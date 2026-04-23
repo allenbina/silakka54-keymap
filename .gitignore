@@ -1,0 +1,19 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Build / firmware artifacts (if we end up forking vial-qmk)
+*.hex
+*.bin
+*.uf2
+firmware/vial-qmk/.build/
+
+# Scratch
+scratch/
+*.bak
