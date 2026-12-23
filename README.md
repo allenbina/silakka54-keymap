@@ -31,17 +31,26 @@ These are compiled in, so Vial has no Tap-Hold settings tab with this firmware. 
 With Docker Desktop running, from Git Bash:
 
 ```bash
-tools/build.sh    # writes firmware/silakka54_corne.uf2
+tools/build.sh    # writes firmware/silakka54_corne_left.uf2 and _right.uf2
 ```
 
 ## Flash
 
-Both halves take the same UF2. Do one half at a time, with the cable between the halves unplugged:
+Each half has its own file: `silakka54_corne_left.uf2` and `silakka54_corne_right.uf2`. USB works on either half, and flashing affects only the half that has the USB cable.
+
+**Key, combo or timing changes:** flash the half you plug into. If you use USB on both sides, flash both, because each half keeps its own copy.
+
+1. Press Esc + T. A drive named `RPI-RP2` appears.
+2. Copy that half's UF2 onto the drive. The keyboard restarts by itself.
+
+**If Esc + T does not work,** or to flash the other half:
 
 1. Unplug USB, then unplug the cable between the halves. Never plug or unplug that cable while USB is connected.
-2. Hold the half's top outer key (Esc on the left, `-` on the right) while plugging USB into that half. A drive named `RPI-RP2` appears. If it does not, hold the BOOT button on the controller while plugging in.
-3. Copy `firmware/silakka54_corne.uf2` onto the drive. The half restarts by itself.
-4. After both halves: unplug USB, reconnect the halves, then plug USB into the **left** half.
+2. Hold the half's top outer key (Esc on the left, `-` on the right) while plugging USB into that half. If the drive does not appear, hold the BOOT button on the controller while plugging in.
+3. Copy that half's UF2 onto the drive.
+4. Unplug USB before reconnecting the halves.
+
+If the letters come out on the wrong sides, a half has the other half's file: flash it with its own.
 
 Flashing a new build resets keys and combos to the ones in `keymap.c`, so save any Vial edits first.
 

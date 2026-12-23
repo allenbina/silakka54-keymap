@@ -8,6 +8,7 @@ Context for Claude Code sessions in this repo.
 - Typing behaviour code is shared with `dactyl_manuform`. A fix in one probably belongs in the other.
 - `RALT_T(KC_L)` is on purpose, to match the Corne.
 - Build with `tools/build.sh`, redraw with `tools/draw.py`, flash as described in `README.md`.
+- One UF2 per half (`EE_HANDS`). Never flash the left file on the right half or the other way round.
 - `default_combos` in `keymap.c` is only written when Vial's combo storage is empty (after a new build is flashed).
 
 ## What this repo is

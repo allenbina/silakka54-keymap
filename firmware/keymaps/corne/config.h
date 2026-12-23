@@ -10,6 +10,15 @@
 
 #define DYNAMIC_KEYMAP_LAYER_COUNT 5
 
+// Each half stores which side it is, so USB works on either half.
+// tools/build.sh makes one UF2 per side.
+#define EE_HANDS
+
+// Hold the top outer key while plugging in to reach the bootloader.
+// Left uses the default matrix [0,0]; the right half needs its own position.
+#define BOOTMAGIC_ROW_RIGHT 5
+#define BOOTMAGIC_COLUMN_RIGHT 0
+
 // Home row mods and combos (values from the Corne's ZMK config)
 #define TAPPING_TERM 280
 #define QUICK_TAP_TERM_PER_KEY

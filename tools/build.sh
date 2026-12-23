@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build the firmware in Docker. The same UF2 goes on both halves.
+# Build the firmware in Docker: one UF2 per half.
 # Usage (Git Bash, Docker Desktop running): tools/build.sh
 set -euo pipefail
 export MSYS_NO_PATHCONV=1
@@ -17,8 +17,11 @@ cd /src/vial-qmk
 git fetch -q --depth 1 origin "$commit"
 git checkout -q -f "$commit"
 git submodule update --init --depth 1 lib/chibios lib/chibios-contrib lib/pico-sdk lib/printf
-rm -rf keyboards/silakka54/keymaps/corne .build
+rm -rf keyboards/silakka54/keymaps/corne
 cp -r /repo/firmware/keymaps/corne keyboards/silakka54/keymaps/
-make -j"$(nproc)" silakka54:corne
-cp .build/silakka54_corne.uf2 /repo/firmware/
+for side in left right; do
+    rm -rf .build
+    make -j"$(nproc)" silakka54:corne EXTRAFLAGS=-DINIT_EE_HANDS_${side^^}
+    cp .build/silakka54_corne.uf2 /repo/firmware/silakka54_corne_${side}.uf2
+done
 '
