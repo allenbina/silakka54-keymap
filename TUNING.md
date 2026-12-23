@@ -1,3 +1,6 @@
+> For the stock firmware with `layouts/*.vil`. The current firmware has its home row settings in
+> `firmware/keymaps/corne/config.h` and `keymap.c`; see `README.md`.
+
 # HRM tuning guide
 
 ## First-load settings (Vial → Settings → Tap-Hold)

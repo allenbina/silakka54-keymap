@@ -1,5 +1,11 @@
 # Changelog
 
+## Corne layout, custom firmware (2026-12-23)
+
+- New Vial-QMK keymap in `firmware/keymaps/corne/`, mirroring the Corne with a number row and changed outer columns.
+- 5 layers instead of the stock 4. Home row mods use the Corne's timing, ported in `dactyl_manuform`.
+- README pictures drawn from `keymap.c` by `tools/draw.py`.
+
 ## v1-hrm — initial (2026-04-23)
 
 - Baseline copied from live Vial export (QWERTY, TD(0) pinky shift, thumb cluster unchanged).

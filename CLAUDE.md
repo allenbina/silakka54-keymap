@@ -2,6 +2,14 @@
 
 Context for Claude Code sessions in this repo.
 
+## Current layout (since 2026-12-23)
+
+- Source of truth: `firmware/keymaps/corne/keymap.c`, mirroring the Corne (`corne-j-keyboard-zmk`). It is custom firmware, so the `.vil` files and the notes about them below are history for the stock firmware.
+- Typing behaviour code is shared with `dactyl_manuform`. A fix in one probably belongs in the other.
+- `RALT_T(KC_L)` is on purpose, to match the Corne.
+- Build with `tools/build.sh`, redraw with `tools/draw.py`, flash as described in `README.md`.
+- `default_combos` in `keymap.c` is only written when Vial's combo storage is empty (after a new build is flashed).
+
 ## What this repo is
 
 Vial configuration for a **Silakka54** split keyboard (wired USB, running Vial-QMK firmware). This tracks the `.vil` files so keymap changes are reversible.

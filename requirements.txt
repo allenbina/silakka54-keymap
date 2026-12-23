@@ -1,0 +1,2 @@
+hidapi==0.16.0
+keymap-drawer==0.23.0

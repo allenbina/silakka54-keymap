@@ -1,0 +1,425 @@
+layers:
+  QWERTY:
+  - $$mdi:keyboard-esc$$
+  - t: '1'
+    s: '!'
+  - t: '2'
+    s: '@'
+  - t: '3'
+    s: '#'
+  - t: '4'
+    s: $
+  - t: '5'
+    s: '%'
+  - t: '6'
+    s: ^
+  - t: '7'
+    s: '&'
+  - t: '8'
+    s: '*'
+  - t: '9'
+    s: (
+  - t: '0'
+    s: )
+  - t: '-'
+    s: _
+  - $$mdi:keyboard-tab$$
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - t: \
+    s: '|'
+  - t: '`'
+    s: '~'
+  - t: A
+    h: $$mdi:apple-keyboard-command$$
+  - t: S
+    h: $$mdi:apple-keyboard-option$$
+  - t: D
+    h: $$mdi:apple-keyboard-shift$$
+  - t: F
+    h: $$mdi:apple-keyboard-control$$
+  - G
+  - H
+  - t: J
+    h: $$mdi:apple-keyboard-control$$
+  - t: K
+    h: $$mdi:apple-keyboard-shift$$
+  - t: L
+    h: $$mdi:apple-keyboard-option$$
+  - t: ;
+    s: ':'
+    h: $$mdi:apple-keyboard-command$$
+  - t: ''''
+    s: '"'
+  - $$mdi:apple-keyboard-control$$
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - t: ','
+    s: <
+  - t: .
+    s: '>'
+  - t: /
+    s: '?'
+  - t: '='
+    s: +
+  - $$mdi:apple-keyboard-option$$
+  - arrows
+  - t: $$mdi:keyboard-return$$
+    h: numpad
+  - t: $$mdi:keyboard-space$$
+    h: num
+  - $$mdi:backspace$$
+  - t: $$mdi:backspace-reverse-outline$$
+    h: mouse
+  num:
+  - &id001
+    t: $$mdi:transfer$$
+    type: trans
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - '!'
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - ^
+  - '&'
+  - '*'
+  - (
+  - )
+  - t: '='
+    s: +
+  - *id001
+  - t: '1'
+    s: '!'
+  - t: '2'
+    s: '@'
+  - t: '3'
+    s: '#'
+  - t: '4'
+    s: $
+  - t: '5'
+    s: '%'
+  - t: '6'
+    s: ^
+  - t: '7'
+    s: '&'
+  - t: '8'
+    s: '*'
+  - t: '9'
+    s: (
+  - t: '0'
+    s: )
+  - t: '`'
+    s: '~'
+  - *id001
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - F11
+  - *id001
+  - *id001
+  - $$mdi:keyboard-space$$
+  - type: held
+  - *id001
+  - F12
+  mouse:
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - F7
+  - t: $$mdi:menu-up$$
+    s: $$mdi:mouse$$
+  - F9
+  - F10
+  - F11
+  - *id001
+  - *id001
+  - $$mdi:mouse-scroll-wheel$$
+  - $$mdi:mouse-right-click-outline$$
+  - $$mdi:mouse-left-click-outline$$
+  - *id001
+  - *id001
+  - t: $$mdi:menu-left$$
+    s: $$mdi:mouse$$
+  - t: $$mdi:menu-down$$
+    s: $$mdi:mouse$$
+  - t: $$mdi:menu-right$$
+    s: $$mdi:mouse$$
+  - PRINT SCREEN
+  - F12
+  - *id001
+  - &id002
+    t: $$mdi:backup-restore$$
+    type: bootloader
+  - *id001
+  - $$mdi:progress-download$$
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - $$mdi:progress-download$$
+  - *id002
+  - SCROLL LOCK
+  - PAUSE BREAK
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - type: held
+  arrows:
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - $$mdi:brightness-7$$
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - $$mdi:volume-high$$
+  - PG UP
+  - HOME
+  - $$mdi:arrow-up-bold$$
+  - END
+  - PG UP
+  - t: '='
+    s: +
+  - $$mdi:brightness-5$$
+  - LEFT WIN
+  - $$mdi:apple-keyboard-option$$
+  - $$mdi:apple-keyboard-shift$$
+  - $$mdi:apple-keyboard-control$$
+  - $$mdi:volume-low$$
+  - PG DN
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - $$mdi:arrow-right-bold$$
+  - PG DN
+  - +
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - $$mdi:volume-off$$
+  - *id001
+  - *id001
+  - t: '['
+    s: '{'
+  - t: ']'
+    s: '}'
+  - *id001
+  - *id001
+  - *id001
+  - type: held
+  - *id001
+  - *id001
+  - $$mdi:backspace-reverse-outline$$
+  - *id001
+  numpad:
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - $$mdi:arrow-up-bold$$
+  - *id001
+  - *id001
+  - t: /
+    s: '?'
+  - t: '7'
+    s: '&'
+  - t: '8'
+    s: '*'
+  - t: '9'
+    s: (
+  - '*'
+  - $$mdi:backspace$$
+  - *id001
+  - *id001
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - $$mdi:arrow-right-bold$$
+  - *id001
+  - t: /
+    s: '?'
+  - t: '4'
+    s: $
+  - t: '5'
+    s: '%'
+  - t: '6'
+    s: ^
+  - t: '-'
+    s: _
+  - *id001
+  - *id001
+  - *id001
+  - *id001
+  - $$mdi:apple-keyboard-shift$$
+  - $$mdi:apple-keyboard-control$$
+  - *id001
+  - '*'
+  - t: '1'
+    s: '!'
+  - t: '2'
+    s: '@'
+  - t: '3'
+    s: '#'
+  - +
+  - *id001
+  - *id001
+  - *id001
+  - type: held
+  - $$mdi:keyboard-return$$
+  - t: '0'
+    s: )
+  - t: .
+    s: '>'
+combos:
+- p:
+  - 14
+  - 15
+  k: (
+  l:
+  - QWERTY
+- p:
+  - 16
+  - 17
+  k: '{'
+  l:
+  - QWERTY
+- p:
+  - 39
+  - 40
+  k: '['
+  l:
+  - QWERTY
+- p:
+  - 20
+  - 21
+  k: )
+  l:
+  - QWERTY
+- p:
+  - 18
+  - 19
+  k: '}'
+  l:
+  - QWERTY
+- p:
+  - 43
+  - 44
+  k: ']'
+  l:
+  - QWERTY
+- p:
+  - 34
+  - 35
+  k: '|'
+  l:
+  - QWERTY
+- p:
+  - 40
+  - 41
+  k: '{'
+  l:
+  - QWERTY
+- p:
+  - 42
+  - 43
+  k: '}'
+  l:
+  - QWERTY
+- p:
+  - 50
+  - 51
+  k: $$mdi:alpha-w-box$$
+  l:
+  - QWERTY
+- p:
+  - 49
+  - 52
+  k: PRINT SCREEN
+  l:
+  - QWERTY
+  a: bottom
+- p:
+  - 0
+  - 17
+  k: $$mdi:progress-download$$
+  l:
+  - QWERTY
+  a: top
+- p:
+  - 48
+  - 53
+  k: Sft/ Caps
+  l:
+  - QWERTY
+  a: top
