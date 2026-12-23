@@ -17,3 +17,6 @@ firmware/vial-qmk/.build/
 # Scratch
 scratch/
 *.bak
+
+# Python
+.venv/
